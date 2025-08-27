@@ -1,0 +1,88 @@
+:root{
+    --darkbgGradient:linear-gradient(to right, #1e2d69, #3f297a) ;
+    --darkTextColor:#dffaff;
+
+    --lightbgGradient:linear-gradient(to right, #5c9be5, #dffaff) ;
+    --brightTextColor:#3f297a;
+    
+    --noGradient:none;
+    --noBGcolor:transparent;
+
+    --darkthemeBtn:white;
+    --lightthemeBtn:black;
+
+    --commontextstyle:large;
+}
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.lightThemeClass{
+    background-image: var(--lightbgGradient);
+    color: var(--brightTextColor) ;
+}
+
+.darkThemeClass{
+    background-image: var(--darkbgGradient);
+    color: var(--darkTextColor);
+}
+
+
+
+header{
+    padding: 3rem;  /* initial padding */
+    width: 100%;
+    position: absolute;
+    /* border-bottom:1px solid blueviolet ;     */
+    display: flex;
+    justify-content: center;
+    z-index: 9999;
+}
+.headingName{
+    background-image: var(--noGradient);
+    font-size: 4rem;
+    font-weight: 600;
+}
+.myLocation{
+    position: absolute;
+    background-image: var(--noGradient);
+    bottom: 4px;
+    right: 1px;
+    font-weight: 600;
+}
+.changeTheme{
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 1px;
+    border: 0;
+    background-image: var(--noBGcolor);
+    
+}
+
+.blockPointCommonHeading{
+    font-weight: 600;
+    text-align: center;
+    padding: 20px;
+}
+
+.introductionPart{
+    padding: 30px 0px 30px 0px;
+}
+
+.skillsANDpassionPart{
+    padding: 0px 30px 0px 30px;
+}
+.commontextstyle{
+    font-size: var(--commontextstyle) ;
+}
+.text{
+    font-style: oblique;
+}
+
+footer{
+    height: 10rem;
+    border: 1px solid white;
+}
